@@ -2,6 +2,9 @@
 
 Class Activities is a responsive stock-trends explorer based on the assignment's stocks and dogs activity concept. It combines an external market-social-data provider with a Supabase-backed saved-stock list.
 
+## Link 
+https://inst377-obaduyi-final-project.vercel.app/ 
+
 ## Target browsers
 
 - Desktop: current Chrome, Edge, Firefox, and Safari
