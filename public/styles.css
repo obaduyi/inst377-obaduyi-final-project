@@ -1,0 +1,15 @@
+:root { color-scheme: light; font-family: Arial, sans-serif; color: #17324d; background: #f4f7fb; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+nav { display: flex; gap: 1rem; padding: 1rem 5vw; background: #17324d; }
+nav a { color: white; text-decoration: none; padding: .55rem .8rem; border-radius: .4rem; }
+nav a.active, nav a:hover { background: #315f86; }
+.page { width: min(1100px, 90vw); margin: 2.5rem auto; }
+.hero { padding: 3rem; border-radius: 1rem; background: white; box-shadow: 0 12px 35px rgba(23,50,77,.12); }
+.eyebrow { text-transform: uppercase; letter-spacing: .12em; font-weight: bold; color: #2d6a96; }
+.button { display: inline-block; margin-top: 1rem; padding: .75rem 1rem; background: #d97706; color: white; text-decoration: none; border-radius: .4rem; }
+.chart-wrap { height: 360px; background: white; padding: 1rem; border-radius: .75rem; }
+#stock-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1rem; }
+.stock-card { background: white; padding: 1rem; border-radius: .75rem; }
+.stock-card button { border: 0; border-radius: .35rem; background: #17324d; color: white; padding: .55rem .75rem; cursor: pointer; }
+@media (max-width: 600px) { nav { flex-wrap: wrap; } .hero { padding: 1.5rem; } .chart-wrap { height: 300px; } }

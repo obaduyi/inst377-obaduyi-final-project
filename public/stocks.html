@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Stock Explorer</title>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+</head>
+<body>
+  <nav aria-label="Primary navigation">
+    <a href="/">Home</a>
+    <a class="active" href="/stocks.html">Stock Explorer</a>
+    <a href="/about.html">About</a>
+  </nav>
+  <main class="page">
+    <h1>Stock Explorer</h1>
+    <p id="status" role="status">Loading stock trends...</p>
+    <div class="swiper">
+      <div class="swiper-wrapper" id="stock-slides"></div>
+    </div>
+    <div class="chart-wrap"><canvas id="stock-chart" aria-label="Stock mentions chart"></canvas></div>
+    <h2>External provider results</h2>
+    <div id="stock-list"></div>
+    <h2>Saved stocks</h2>
+    <ul id="saved-list"></ul>
+  </main>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="/stocks.js"></script>
+</body>
+</html>
